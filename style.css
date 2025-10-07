@@ -1,0 +1,339 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    position: relative;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.sign-up-container,
+.sign-in-container {
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 1.5rem;
+    padding: 6rem;
+}
+
+.top {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: .5rem;
+}
+
+.top h2 {
+    font-family: "poppins";
+}
+
+.top p {
+    font-family: "inter";
+    font-size: 0.8rem;
+    color: rgb(63, 63, 63);
+}
+
+form {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 1rem;
+}
+
+.input {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: .5rem;
+}
+
+.input label {
+    width: fit-content;
+    height: auto;
+    font-family: "inter";
+    font-size: .8rem;
+    font-weight: 700;
+}
+
+.input input {
+    width: 100%;
+    height: auto;
+    padding: .8rem 1rem;
+    background-color: #f1f1f1;
+    border: solid 1px #c7c7c7;
+    border-radius: .5rem;
+}
+
+.remember {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.remember div {
+    width: fit-content;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    column-gap: .5rem;
+    font-family: "inter";
+    font-size: .8rem;
+}
+
+.remember a {
+    width: fit-content;
+    font-family: "inter";
+    font-size: .8rem;
+    text-decoration: none;
+    color: black;
+}
+
+.remember input {
+    color: #000000;
+}
+
+form button {
+    width: 100%;
+    height: auto;
+    padding: 1rem;
+    font-family: "inter";
+    font-weight: 700;
+    color: white;
+    background-color: #000000;
+    border: none;
+    border-radius: .7rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+form button:hover {
+    background-color: #303030;
+}
+
+.bottom {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 2rem;
+}
+
+.bottom div {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: .2rem;
+}
+
+.bottom div a {
+    font-family: "inter";
+    font-weight: 700;
+    color: #000000;
+    text-decoration: none;
+    font-size: .9rem;
+}
+
+
+.bottom p {
+    font-family: "inter";
+    font-size: .8rem;
+    color: #3b3b3b;
+}
+
+.social-login {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: center;
+    column-gap: 2rem;
+}
+
+.social-login a {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    border: solid 1px #c7c7c7;
+    padding: 1rem;
+    border-radius: .5rem;
+    column-gap: .5rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: black;
+    transition: all 0.3s ease;
+}
+
+.social-login a:hover {
+    background-color: #f1f1f1;
+}
+
+.right-container {
+    width: 50%;
+    height: 100vh;
+    background: url(./about\ image.jpeg);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 6rem;
+}
+
+.right-container::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.right-top-container {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    row-gap: 1rem;
+    z-index: 2;
+    padding: 3rem 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.top-right {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: .5rem;
+}
+
+.top-right p {
+    font-family: "inter";
+    font-size: .8rem;
+    color: #3b3b3b;
+}
+
+.right-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.2rem 1rem;
+    background-color: #000000;
+    color: white;
+    border-radius: .4rem;
+}
+
+.right-top-container p {
+    width: 100%;
+    height: auto;
+    text-align: center;
+    font-family: "inter";
+    font-size: .8rem;
+    color: #303030;
+    line-height: 1.4;
+}
+
+.bottom-right {
+    width: 60%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.bottom-right div {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: .5rem;
+}
+
+
+.bottom-right div p {
+    width: fit-content;
+}
+
+
+@media screen and (max-width: 1140px) {
+
+    .right-container {
+        padding: 2rem;
+    }
+
+
+    .sign-in-container,
+    .sign-up-container {
+        padding: 2rem;
+        width: 50%;
+    }
+
+    .top {
+        width: 100%;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .right-container {
+        display: none;
+    }
+
+    .sign-in-container,
+    .sign-up-container {
+        padding: 2rem;
+        width: 100%;
+    }
+
+    .top {
+        width: 100%;
+    }
+}
